@@ -1,0 +1,408 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+html{
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --main-color: #fff;
+    --style-color: indianred;
+}
+
+body {
+    background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.2)), url('Travel_pics/anime4.jpg');
+    background-size: cover;
+    height: 100vh;
+    width: 100vw;
+    flex-wrap: nowrap;
+}
+
+header {
+    background: transparent;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    animation: header 1s ease-in;    
+    justify-content: space-between;
+    align-items: center;
+}
+
+@keyframes header {
+    0% {
+     transform: translateY(-50px);
+     opacity: 0;
+    }
+    100% {
+     transform: translateY(0);
+     opacity: 1;
+    }
+}
+
+header h2 {
+    color: var(--main-color);
+    font-size: 2em;
+    margin-left: 30px;
+}
+
+
+header h2 .style {
+    font-weight: bold;
+    color: var(--style-color);
+}
+
+header .nav_bar {
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav_bar a {
+    text-decoration: none;
+    font-size: 1.2em;
+    color: var(--main-color);
+    position: relative;
+    cursor: pointer;
+}
+
+.trip {
+    text-decoration: none;
+    color: var(--main-color);
+}
+
+.nav_bar a::after {
+    content: '';
+    position: absolute;
+    height: 2px;
+    width: 0;
+    left: 0%;
+    bottom: -5px;
+    transition: width 0.3s ease-in-out;
+    background: var(--style-color);
+}
+
+.nav_bar a:hover::after {
+    width: 90%;
+}
+
+.nav_bar a:hover {
+    color: var(--style-color);
+}
+
+header .reg {
+    margin-right: 20px;
+    color: var(--main-color);
+    font-size: 1em;
+    padding: 8px 10px;
+    letter-spacing:3px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: border 0.5s ease,background 0.5s ease-in-out;
+    background: var(--style-color);
+}
+
+.reg a {
+    text-decoration: none;
+    color: var(--main-color);
+}
+
+header .reg:hover {
+    background: transparent;
+    border: 2px solid var(--style-color);
+}
+
+.pentagon {
+    height: 100%;
+    width: 100%;
+    animation: intro 2s ease-in-out;    
+}
+
+.page {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    max-width: 750px;
+    height: 50%;
+    color: var(--main-color);
+    transform: translate(-50%,-50%);
+}
+
+@keyframes intro{
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+    100% {
+       transform: translateY(-50px);
+       opacity: 1;
+    }
+}
+
+.page .txt {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   letter-spacing: 5px;
+}
+
+.page .travel-txt {
+    font-size: 3.5em;
+}
+
+.page .travel-txt .agent {
+    display: flex;
+    align-items: center;
+    justify-content: center;  
+}
+
+.page .trip {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page .trip .zit {
+    background: var(--style-color);
+    letter-spacing: 3px;
+    padding: 8px 15px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.5s ease-in, border 0.5s ease-in-out;    
+}
+
+.page .trip .zit:hover{
+    background: transparent;
+    transform: translateY(-3px);
+    border: 2px solid var(--style-color);
+}
+
+@media (min-width: 459px) and (max-width: 480px) {
+    html {
+        font-size: 15px;
+    }
+
+   header h2 {
+    color: var(--main-color);
+    font-size: 1.2em;
+    margin-left: 5px;
+    margin-right: 0;
+}
+
+   header .reg {
+    padding: 8px 5px;
+    letter-spacing: 1px;
+    font-size: 0.8em;
+    margin-right: 20px;
+}    
+
+  .nav_bar a {
+    font-size: 0.7em;
+    font-weight: 300;
+}
+
+  .pentagon .travel-txt {
+    font-size: 1.6em;
+    font-weight: 300;
+}
+}
+
+
+@media (min-width: 481px) and (max-width: 768px){
+    html {
+        font-size: 16px;
+    }
+
+    header {
+        width: 100%;
+    }
+
+     h2 {
+        font-size: 0.7em;
+        margin-left: 10px;
+    }
+
+    .nav_bar a {
+        font-size: 0.9em;
+    }
+
+   .page .travel-txt {
+    font-size: 2.6em;
+    font: 400;
+}       
+}
+
+@media (min-width: 1024px) and (max-width: 1440px) {
+    html {
+        font-size: 17px;
+    }
+
+  .pentagon .travel-txt {
+    font-size: 2.8em;
+    font-weight: 300;
+}    
+
+   header .reg {
+    padding: 8px 10px;
+    letter-spacing: 2px;
+    font-size: 1em;
+    margin-right: 30px;
+}    
+}
+
+@media (min-width: 360px) and (max-width: 458px) {
+   .page .travel-txt {
+    font-size: 1.2em;
+    padding-left: 10px;
+    font: 400;
+}  
+
+    body {
+        background-size: cover;
+        width:100vw;
+        height: 100vh;    
+    }
+      
+header {
+    background: transparent;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    position:relative;
+    justify-content: flex-start;
+}
+
+   header .reg {
+    padding: 8px 8px;
+    letter-spacing: 1px;
+    font-size: 0.6em;
+    margin-right: 5px;
+    margin-left: 2px;
+    position: absolute;
+    right: 0;
+}    
+
+    header .nav_bar {
+    width: 70%;
+    display: flex;
+    justify-content: center;
+}
+
+   header h2 {
+    color: var(--main-color);
+    font-size: 0.8em;
+    margin-left: 5px;
+    margin-right: 0;
+}
+
+    .nav_bar a {
+        font-size: 0.4em;
+        margin: 3px;
+    }
+
+    .nav_bar {
+        width: 60%;
+    }
+}
+
+@media (min-width: 567px) and (max-width: 768px) {
+    header h2 {
+    color: var(--main-color);
+    font-size: 0.8em;
+    margin-left: 5px;
+    margin-right: 0;
+}    
+
+    body {
+        background-size: cover;
+        width:100vw;
+        height: 100vh;    
+    }
+      
+   header .reg {
+    padding: 8px 8px;
+    letter-spacing: 1px;
+    font-size: 0.6em;
+    margin-right: 30px;
+}    
+
+    .nav_bar a {
+        font-size: 0.8em;
+    }
+
+   .page .travel-txt {
+    font-size: 1.9em;
+    font: 400;
+}  
+
+}
+
+
+@media (max-width:480px){
+    html{
+        font-size: 14px;
+    }
+    .nav_bar{
+        width: 10%;
+    }
+    h2{
+        color: black;
+    }
+}
+
+@media (min-width: 320px) and (max-width: 359px) {
+    .nav_bar a {
+        font-size: 0.1em;
+        margin: 3px;
+    }  
+    
+    body {
+        background-size: cover;
+        width:100vw;
+        height: 100vh;
+        
+    }
+      
+    header .nav_bar {
+    width: 70%;
+    display: flex;
+    justify-content: center;
+}
+   .page .travel-txt {
+    font-size: 0.8em;
+    font: 400;
+}     
+
+    header h2 {
+    color: var(--main-color);
+    font-size: 0.1em;
+    margin-left: 5px;
+    margin-right: 0;
+}    
+
+  header .reg {
+    padding: 8px 5px;
+    font-size: 0.4em;
+    letter-spacing: 0;
+    position: absolute;
+    right: 0;  
+    margin-right: 5px;
+} 
+
+header {
+    background: transparent;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    position: absolute;
+    justify-content: flex-start;
+}
+
+.page .trip .zit {
+    padding: 8px 15px;
+    font-size: 0.5em
+}
+}
